@@ -1,0 +1,34 @@
+01-01-01	...
+01-01-02	10 minutos MXene X5
+01-01-03	...
+01-14-01	10 minutos MXene X6
+01-14-02	10 minutos MXene X5
+
+MXene X5
+
+01-14-03	Medición de fuerza
+01-14-04	F2C2 (Nodo fuera de rango)
+01-14-05	F2C2 (Pérdida de nodo F2C2)
+01-14-06	F2C2 (Prueba rápida)
+01-14-07	Sin sensor
+01-14-08	F2C3 (Pérdida de nodo F2C2)
+01-14-09	F3C3 (Pérdida de varios nodos)
+01-14-10	Sin estímulo
+01-14-11	Revisión con valor de fuerza alta
+
+MXene X6
+
+01-16-01	F3C3 (Un pulso)
+01-16-02	F3C3 (Prueba rápida)
+01-16-03	F3C3 (Prueba lenta)
+01-16-04	F3C2 (Sin compresión)
+01-16-05	F3C2 (Medición de fuerza)
+01-16-06	F3C2 (Poca compresión)
+01-16-07	F3C2 (Prueba rápida, falso contacto)
+01-16-08	F3C2 (Prueba lenta, sin compresión al principio)
+01-16-09	F3C2 (Prueba lenta)
+01-16-10	F2C3 (Prueba rápida)
+01-16-11	F2C3 (Prueba lenta)
+01-16-12	F2C2 (Prueba lenta)
+01-16-13	F2C2 (Prueba rápida, sin registro)
+
